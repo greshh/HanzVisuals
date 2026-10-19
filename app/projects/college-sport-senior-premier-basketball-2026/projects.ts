@@ -68,49 +68,49 @@ export const seniorPrems2026Projects: Project[] = [
     "round": 11,
     "home": "Westlake",
     "away": "Auckland Grammar",
-    "date": "2026-07-27  ",
+    "date": "2026-07-27",
     "link": "https://photos.app.goo.gl/Q6whBw269aCyTN8GA"
   },
   {
     "round": 12,
     "home": "Rosmini",
     "away": "St Peters",
-    "date": "2026-07-31  ",
+    "date": "2026-07-31",
     "link": "https://photos.app.goo.gl/2dxT9RKCbyNGaLYV8"
   },
   {
     "round": 12,
     "home": "Westlake",
     "away": "Sacred Heart",
-    "date": "2026-07-31  ",
+    "date": "2026-07-31",
     "link": "https://photos.app.goo.gl/NH23ayeAduSbhxxC9"
   },
   {
     "round": 13,
     "home": "St Kentigern",
     "away": "Rosmini",
-    "date": "2026-08-08  ",
+    "date": "2026-08-08",
     "link": "https://photos.app.goo.gl/aB3wZWCH5ysTcK1M7"
   },
   {
     "round": 14,
     "home": "Rosmini",
     "away": "Dilworth",
-    "date": "2026-08-15  ",
+    "date": "2026-08-15",
     "link": "https://photos.app.goo.gl/B6xYyAPzSo5hyYHz8"
   },
   {
-    "round": "Semis",
+    "name": "Semis",
     "home": "Westlake",
     "away": "St Kentigern",
-    "date": "2026-08-21  ",
+    "date": "2026-08-21",
     "link": "https://photos.app.goo.gl/qZxpBWypQDj2vpGz8"
   },
   {
-    "round": "Finals",
+    "name": "Finals",
     "home": "Westlake",
     "away": "AGS",
-    "date": "2026-08-27  ",
+    "date": "2026-08-27",
     "link": "https://photos.app.goo.gl/3t6ij6u4e2DezE4o7"
   }
 ]

@@ -42,7 +42,12 @@ const [currentFile, setCurrentFile] = useState("");
               rel="noopener noreferrer"
             >
               <div className="w-full h-fit md:h-full p-3 bg-white flex flex-col md:flex-row items-center justify-center rounded-lg md:gap-10 hover:bg-[#bcc7f5] transition-hover duration-500">
+                {project.round &&
                 <p className="text-xl text-[#1a1945] text-center font-phonk text-wrap">{`Round ${project.round}`.toUpperCase()}</p>
+                }
+                {project.name &&
+                <p className="text-xl text-[#1a1945] text-center font-phonk text-wrap">{project.name.toUpperCase()}</p>
+                }
                 <div className="flex flex-row gap-3 items-center justify-center">
                   <p className="text-[#1a1945] text-center font-phonk text-3xl text-wrap">{project.home.toUpperCase()}</p>
                   {project.away && <p className="hidden md:inline text-lg text-[#1a1945] text-center font-phonk text-wrap">VS</p>}

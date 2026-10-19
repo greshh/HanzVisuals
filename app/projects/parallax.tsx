@@ -41,7 +41,7 @@ export default function Parallax({ projectKey }: { projectKey: string }) {
           className="object-cover w-full"
         />
       </div>
-      <div className="h-36 md:h-60"/>
+      <div className="h-36 md:h-96"/>
       <div className="relative z-10">
         <Image 
           src={`/projects/${projectKey}/${projectKey}.png`} 
