@@ -218,7 +218,8 @@ export const projects: Project[] = [
     "name": "UNIM8S Semester 2 2026",
     "key": "unim8s-semester-2-2026",
     "startDate": "2026-09-30",
-    "tags": ["photos", "volleyball"],
+    "endDate": "2026-10-15",
+    "tags": ["photos", "volleyball", "basketball", "other"],
     "link": "/projects/unim8s-semester-2-2026"
   },
 ]
