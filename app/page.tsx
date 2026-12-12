@@ -65,7 +65,9 @@ export default function Home() {
       <div className="px-12 md:px-40 mt-32 md:mt-40 mb-16 md:mb-28 flex flex-col md:flex-row gap-5 md:gap-10 items-center h-fit">
         <div>
           <h2 id="who-we-are" className="font-phonk text-3xl md:text-4xl mb-5 scroll-mt-60 text-black">{("Who we are").toUpperCase()}</h2>
-          <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Kia Ora! <span className="font-bold">Hanz Visuals</span> is run by two brothers, Dhon and Hanz, based in Auckland, New Zealand. We grew up with basketball, volleyball, and other sports, so we know firsthand the highs, the lows, and everything in between that comes with sports. We love capturing those moments: the small details that make the game what it is. Being creative at heart, we combine our love for the game with our passion to create, which is why we are so passionate about sports photography.</p>
+          <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Kia Ora! <span className="font-bold">Hanz Visuals</span> is a sibling-run photography team made up of <span className="font-bold">Dhon</span> and <span className="font-bold">Hanz</span>, based in Auckland, New Zealand.</p>
+          <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Having grown up playing and following basketball, volleyball and other sports, we understand firsthand the highs, the lows, and everything in between that makes sport so special. We love capturing those moments, from the big game-changing moment to the little details that we know teams and players will love.</p>
+          <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Creative at heart, we combine our love for sport with our passion for storytelling, bringing moments on and off the court to life through photography and videography.</p>
           <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Whether we're creating personal athlete content, promoting your next sports event, or capturing high-intensity moments, we focus on clean visuals, strong storytelling, and shooting with purpose. For us, it's not just about taking photos; it's about delivering images and media that athletes, teams, and creatives are proud to share.</p>
         </div>
         <div className="flex flex-row gap-3">
@@ -94,11 +96,20 @@ export default function Home() {
           </div>
         </TransitionLink>
       </div>
-      <div className="w-full flex justify-center my-12 md:my-16">
-        <a className="flex flex-row w-fit flex-wrap justify-center items-center gap-1 md:gap-5 hover:scale-105 transition-all duration-500" href="https://www.instagram.com/campdavidnz/" target="_blank" rel="noopener noreferrer">
-          <CursorGradientText/>
-          <Image src="/home/camp-david.png" alt="Camp David logo" width={1000} height={1000} className="w-fit h-20 md:h-40"/>
-        </a>
+      <div className="w-full flex flex-col items-center my-12 md:my-16">
+        <h1
+          className="text-5xl md:text-8xl tracking-wide md:leading-relaxed font-humane h-fit w-fit text-black"
+        >
+          {"Worked with these brands/teams".toUpperCase()}
+        </h1>
+        <div className="flex flex-row w-full flex-wrap justify-center items-center gap-2 md:gap-10">
+          <Image src="/home/brands/sas.png" alt="SAS SLAM" width={1000} height={1000} className="w-fit h-20 md:h-40 hover:scale-105 transition-all duration-500"/>
+          <Image src="/home/brands/utsnz.png" alt="University & Tertiary Sport New Zealand" width={1000} height={1000} className="w-fit h-20 md:h-40 hover:scale-105 transition-all duration-500"/>
+          <Image src="/home/brands/camp-david.png" alt="Camp David" width={1000} height={1000} className="w-fit h-20 md:h-40 hover:scale-105 transition-all duration-500"/> 
+          <Image src="/home/brands/rollerblacks.png" alt="New Zealand Rollerblacks" width={1000} height={1000} className="w-fit h-20 md:h-40 hover:scale-105 transition-all duration-500"/>
+          <Image src="/home/brands/westlake-boys-high-school.png" alt="Westlake Boys High School" width={1000} height={1000} className="w-fit h-20 md:h-40 hover:scale-105 transition-all duration-500"/>
+          <Image src="/home/brands/raiders.png" alt="Harbour Raiders" width={1000} height={1000} className="w-fit h-20 md:h-40 hover:scale-105 transition-all duration-500"/>
+        </div>
       </div>
       <div className="px-5 md:px-52 mb-5 md:mb-0">
         <BeholdWidget feedId="rdtdsHThyYufM7k0s3R6"/>
