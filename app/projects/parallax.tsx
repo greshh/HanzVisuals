@@ -33,7 +33,7 @@ export default function Parallax({ projectKey }: { projectKey: string }) {
 
   return (
     <div className="relative h-fit w-full">
-      <div ref={bgRef} className="absolute inset-0 z-0 w-full h-[20rem] md:h-[32rem]">
+      <div ref={bgRef} className="absolute inset-0 z-0 w-full h-[20rem] md:h-[40rem]">
         <Image 
           src={`/projects/${projectKey}/parallax-background.jpg`}
           alt="Background" 
@@ -41,7 +41,7 @@ export default function Parallax({ projectKey }: { projectKey: string }) {
           className="object-cover w-full"
         />
       </div>
-      <div className="h-72 md:h-96"/>
+      <div className="h-72 md:h-[26rem]"/>
       <div className="relative z-10">
         <Image 
           src={`/projects/${projectKey}/${projectKey}.png`} 
