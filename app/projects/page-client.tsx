@@ -84,7 +84,7 @@ export default function ProjectsClient() {
     <div>
       {currentFile != "" && <FileView name={currentFile} type={currentFile.slice(-3)} setCurrentFile={setCurrentFile}/>}
       <div className="bg-white w-full z-10">
-        <div className="flex bg-gradient-to-b from-neutral-950 to-neutral-500 w-full h-60 md:h-[90vh] justify-center items-center">
+        <div className="flex bg-gradient-to-b from-neutral-950 to-neutral-500 w-full h-60 md:h-[90vh] justify-center items-center"> 
           <h1 className="text-white font-humane text-[7.5rem] md:text-[200px] lg:text-[400px] font-semibold tracking-wider">{("Portfolio").toUpperCase()}</h1>
           <ScrollDown url="/projects#filter"/>
         </div>
@@ -102,7 +102,7 @@ export default function ProjectsClient() {
             />
             {selectedFilters.length > 0 ? (selectedFilters.map(f=>(
               <div 
-                className="flex w-fit text-nowrap flex-row gap-2 py-1 px-3 text-center rounded-2xl items-center text-black font-anonymouspro" 
+                className="flex w-fit text-nowrap flex-row gap-2 py-1 px-3 text-center rounded-2xl items-center text-black font-plusjakartasans" 
                 style={{backgroundColor: f.colour}}
                 key={f.key}
               >
@@ -118,13 +118,13 @@ export default function ProjectsClient() {
               <div className="flex flex-col justify-center">
                 <div className="flex flex-row gap-3 md:gap-4">
                   <img src="/projects/arrow.svg" alt="arrow left" className="mx-auto"/>
-                  <p className="text-black italic font-anonymouspro font-semibold h-full whitespace-nowrap text-base md:text-xl">select filters!</p>
+                  <p className="text-black italic font-plusjakartasans font-semibold h-full whitespace-nowrap text-base md:text-xl">select filters!</p>
                 </div>
               </div>
             )}
           </div>
           <div className="w-fit">
-              <div className="flex flex-wrap gap-5 lg:gap-9 xl:gap-9 font-anonymouspro">
+              <div className="flex flex-wrap gap-5 lg:gap-9 xl:gap-9 font-plusjakartasans">
               {projectList.length > 0 ? (projectList.map(p=>{
                 let startDate = "";
                 let endDate = "";
@@ -158,26 +158,26 @@ export default function ProjectsClient() {
                         <div className="bg-gradient-to-t from-neutral-300 to-[#e5e5e5e1] w-full md:w-60 h-40 md:h-fit p-4 opacity-100 md:opacity-0 md:group-hover:opacity-100 md:transition-opacity md:duration-500 z-10 flex flex-col justify-center items-end">
                           <div className="flex flex-row gap-1">
                             {p.tags.includes("photos") && <div 
-                              className="bg-[#E6D7C3] w-fit flex flex-row gap-2 py-1 px-3 text-center rounded-2xl text-base items-center text-black font-anonymouspro mb-2" 
+                              className="bg-[#E6D7C3] w-fit flex flex-row gap-2 py-1 px-3 text-center rounded-2xl text-base items-center text-black font-plusjakartasans mb-2" 
                               key="photos"
                             >
                               <p className="text-center font-bold">Photos</p>
                             </div>}
                             {p.tags.includes("videos") && <div 
-                              className="bg-[#C2D0DE] flex flex-row gap-2 py-1 px-3 text-center text-base rounded-2xl items-center text-black font-anonymouspro mb-2" 
+                              className="bg-[#C2D0DE] flex flex-row gap-2 py-1 px-3 text-center text-base rounded-2xl items-center text-black font-plusjakartasans mb-2" 
                               key="videos"
                             >
                               <p className="text-center font-bold">Videos</p>
                             </div>}
                             {p.tags.includes("graphics") && <div 
-                              className="bg-[#D9B3FF] flex flex-row gap-2 py-1 px-3 text-center rounded-2xl items-center text-base text-black font-anonymouspro mb-2" 
+                              className="bg-[#D9B3FF] flex flex-row gap-2 py-1 px-3 text-center rounded-2xl items-center text-base text-black font-plusjakartasans mb-2" 
                               key="graphics"
                             >
                               <p className="text-center font-bold">Graphics</p>
                             </div>}
                           </div>
                           <p className="text-black leading-none font-phonk text-2xl text-ellipsis">{p.name.toUpperCase()}</p>
-                          <p className="text-black text-base font-semibold">{startDate && <span>{startDate}</span>}{p.endDate && <span> - {endDate}</span>}</p>
+                          <p className="text-black text-base ">{startDate && <span>{startDate}</span>}{p.endDate && <span> - {endDate}</span>}</p>
                         </div>
                       </div>
                     </TransitionLink>
@@ -205,25 +205,25 @@ export default function ProjectsClient() {
                           />
                           <div className="bg-gradient-to-t from-neutral-300 to-[#e5e5e5e1] w-full md:w-60 h-40 md:h-fit p-4 opacity-100 md:opacity-0 md:group-hover:opacity-100 md:transition-opacity md:duration-500 z-10 flex flex-col justify-center items-end">
                           {p.tags.includes("photos") && <div 
-                            className="bg-[#E6D7C3] w-fit flex flex-row gap-2 py-1 px-3 text-center rounded-2xl text-base items-center text-black font-anonymouspro mb-2" 
+                            className="bg-[#E6D7C3] w-fit flex flex-row gap-2 py-1 px-3 text-center rounded-2xl text-base items-center text-black font-plusjakartasans mb-2" 
                             key="photos"
                           >
                             <p className="text-center font-bold">Photos</p>
                           </div>}
                           {p.tags.includes("videos") && <div 
-                            className="bg-[#C2D0DE] flex flex-row gap-2 py-1 px-3 text-center text-base rounded-2xl items-center text-black font-anonymouspro mb-2" 
+                            className="bg-[#C2D0DE] flex flex-row gap-2 py-1 px-3 text-center text-base rounded-2xl items-center text-black font-plusjakartasans mb-2" 
                             key="videos"
                           >
                             <p className="text-center font-bold">Videos</p>
                           </div>}
                           {p.tags.includes("graphics") && <div 
-                            className="bg-[#D9B3FF] flex flex-row gap-2 py-1 px-3 text-center rounded-2xl items-center text-base text-black font-anonymouspro mb-2" 
+                            className="bg-[#D9B3FF] flex flex-row gap-2 py-1 px-3 text-center rounded-2xl items-center text-base text-black font-plusjakartasans mb-2" 
                             key="graphics"
                           >
                             <p className="text-center font-bold">Graphics</p>
                           </div>}
                             <p className="text-black leading-none font-phonk text-2xl text-ellipsis">{p.name.toUpperCase()}</p>
-                            <p className="text-black text-base font-semibold">{startDate && <span>{startDate}</span>}{p.endDate && <span> - {endDate}</span>}</p>
+                            <p className="text-black text-base ">{startDate && <span>{startDate}</span>}{p.endDate && <span> - {endDate}</span>}</p>
                           </div>
                         </div>
                       </a>
@@ -244,25 +244,25 @@ export default function ProjectsClient() {
                         />
                         <div className="bg-gradient-to-t from-neutral-300 to-[#e5e5e5e1] w-full md:w-60 h-40 md:h-fit p-4 opacity-100 md:opacity-0 md:group-hover:opacity-100 md:transition-opacity md:duration-500 z-10 flex flex-col justify-center items-end">
                           {p.tags.includes("photos") && <div 
-                            className="bg-[#E6D7C3] w-fit flex flex-row gap-2 py-1 px-3 text-center rounded-2xl text-base items-center text-black font-anonymouspro mb-2" 
+                            className="bg-[#E6D7C3] w-fit flex flex-row gap-2 py-1 px-3 text-center rounded-2xl text-base items-center text-black font-plusjakartasans mb-2" 
                             key="photos"
                           >
                             <p className="text-center font-bold">Photos</p>
                           </div>}
                           {p.tags.includes("videos") && <div 
-                            className="bg-[#C2D0DE] flex flex-row gap-2 py-1 px-3 text-center text-base rounded-2xl items-center text-black font-anonymouspro mb-2" 
+                            className="bg-[#C2D0DE] flex flex-row gap-2 py-1 px-3 text-center text-base rounded-2xl items-center text-black font-plusjakartasans mb-2" 
                             key="videos"
                           >
                             <p className="text-center font-bold">Videos</p>
                           </div>}
                           {p.tags.includes("graphics") && <div 
-                            className="bg-[#D9B3FF] flex flex-row gap-2 py-1 px-3 text-center rounded-2xl items-center text-base text-black font-anonymouspro mb-2" 
+                            className="bg-[#D9B3FF] flex flex-row gap-2 py-1 px-3 text-center rounded-2xl items-center text-base text-black font-plusjakartasans mb-2" 
                             key="graphics"
                           >
                             <p className="text-center font-bold">Graphics</p>
                           </div>}
                           <p className="text-black leading-none font-phonk text-2xl text-ellipsis">{p.name.toUpperCase()}</p>
-                          <p className="text-black text-base font-semibold">{startDate && <span>{startDate}</span>}{p.endDate && <span> - {endDate}</span>}</p>
+                          <p className="text-black text-base ">{startDate && <span>{startDate}</span>}{p.endDate && <span> - {endDate}</span>}</p>
                         </div>
                       </div>
                     )

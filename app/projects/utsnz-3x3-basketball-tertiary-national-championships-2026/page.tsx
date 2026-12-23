@@ -90,7 +90,7 @@ export default function UTSNZ_3X3_2026() {
       </div>
       <div className="w-full h-fit bg-gradient-to-b from-[#8d898aff] to-black flex justify-center text-white py-10 md:pt-20 md:pb-24">
         <div className="flex flex-col gap-2 justify-center items-center my-5 h-fit w-fit">
-          <p className="font-anonymouspro text-sm md:text-xl tracking-normal text-center">Hanz Visuals with @in.sh0tt and @zee_photoz_</p>
+          <p className="font-plusjakartasans text-sm md:text-xl tracking-normal text-center">Hanz Visuals with @in.sh0tt and @zee_photoz_</p>
           <Image 
             src="/projects/utsnz-3x3-basketball-tertiary-national-championships-2026/volunteer-photographer.jpg" 
             alt="Hanz Visuals with @in.sh0tt and @shuddho_huq" 
@@ -110,7 +110,7 @@ export default function UTSNZ_3X3_2026() {
               <h3 className="col-start-1 row-start-1 w-full font-phonk opacity-0 md:text-8xl text-shadow-lg md:opacity-50 md:group-hover:opacity-0 transition-opacity duration-500">{"Behind the Lens".toUpperCase()}</h3>
               <div className="col-start-1 row-start-1 flex flex-col gap-0 md:gap-5 justify-center items-center opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-500">
                 <h3 className="font-phonk text-3xl md:text-5xl text-shadow-lg leading-none">{"Behind the Lens".toUpperCase()}<span className="hidden md:inline">{" at the National Tertiary 3x3 Championships".toUpperCase()}</span></h3>
-                <p className="font-anonymouspro text-sm md:text-2xl tracking-normal text-shadow-lg">Full story at UTSNZ News</p>
+                <p className="font-plusjakartasans text-sm md:text-2xl tracking-normal text-shadow-lg">Full story at UTSNZ News</p>
               </div>
             </div>
           </div>
@@ -125,7 +125,7 @@ export default function UTSNZ_3X3_2026() {
           </div>
           <div className="absolute inset-0 w-full h-full text-center text-white flex flex-col gap-1 md:gap-0 justify-center items-center opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 px-5 md:px-10">
             <h3 className="font-phonk text-3xl md:text-6xl text-shadow-lg leading-none"><span className="hidden md:inline">{"3x3 Basketball".toUpperCase()}</span>{" Photo Album".toUpperCase()}</h3>
-            <p className="font-anonymouspro hidden md:inline md:text-2xl tracking-normal text-shadow-lg italic">click here</p>
+            <p className="font-plusjakartasans hidden md:inline md:text-2xl tracking-normal text-shadow-lg italic">click here</p>
           </div>
         </div>
       </a>

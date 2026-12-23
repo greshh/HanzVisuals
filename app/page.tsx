@@ -65,7 +65,7 @@ export default function Home() {
       <div className="px-12 md:px-40 mt-32 md:mt-40 mb-16 md:mb-28 flex flex-col md:flex-row gap-5 md:gap-10 items-center h-fit">
         <div>
           <h2 id="who-we-are" className="font-phonk text-3xl md:text-4xl mb-5 scroll-mt-60 text-black">{("Who we are").toUpperCase()}</h2>
-          <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Kia Ora! <span className="italic">Hanz Visuals</span> is a sibling-run photography team made up of <span className="font-bold">Dhon</span> and <span className="font-bold">Hanz</span>, based in Auckland, New Zealand.</p>
+          <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Kia Ora! <span className="italic">Hanz Visuals</span> is a sibling-run photography team made up of <span className="italic">Dhon</span> and <span className="italic">Hanz</span>, based in Auckland, New Zealand.</p>
           <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Having grown up playing and following basketball, volleyball and other sports, we understand firsthand the highs, the lows, and everything in between that makes sport so special. We love capturing those moments, from the big game-changing moment to the little details that we know teams and players will love.</p>
           <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Creative at heart, we combine our love for sport with our passion for storytelling, bringing moments on and off the court to life through photography and videography.</p>
           <p className="mb-6 text-md md:text-xl text-black md:leading-relaxed">Whether we're creating personal athlete content, promoting your next sports event, or capturing high-intensity moments, we focus on clean visuals, strong storytelling, and shooting with purpose. For us, it's not just about taking photos; it's about delivering images and media that athletes, teams, and creatives are proud to share.</p>
@@ -92,7 +92,7 @@ export default function Home() {
           <div className="absolute z-10 w-full h-full backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500"/>
           <div className="absolute z-20 w-full h-full flex flex-col items-center justify-center">
               <h2 className="font-humane text-[30vw] md:text-[20vw] tracking-wider font-semibold leading-none" style={{ textShadow: "0px 5px 10px #000000" }}>PORTFOLIO</h2>
-              <p className="italic text-2xl leading-none -mt-3 md:-mt-8 font-anonymouspro" style={{ textShadow: "0px 2px 8px #000000" }}>click here</p>
+              <p className="italic text-2xl leading-none -mt-3 md:-mt-8 font-plusjakartasans" style={{ textShadow: "0px 2px 8px #000000" }}>click here</p>
           </div>
         </TransitionLink>
       </div>
@@ -115,11 +115,11 @@ export default function Home() {
         <BeholdWidget feedId="rdtdsHThyYufM7k0s3R6"/>
       </div>
       <div className="bg-gradient-to-b from-white to-neutral-950 h-20 md:h-40"/>
-      <div className="text-center bg-neutral-950 text-white py-16 md:py-52 relative h-fit w-full font-anonymouspro flex flex-col items-center justify-center md:justify-normal gap-2 flex-wrap">
+      <div className="text-center bg-neutral-950 text-white py-16 md:py-52 relative h-fit w-full font-plusjakartasans flex flex-col items-center justify-center md:justify-normal gap-2 flex-wrap">
         <div className="flex flex-row w-full flex-wrap gap-6 md:gap-0 justify-center md:justify-normal">
           <div className="flex flex-col items-center md:items-end justify-center w-full md:w-[50%] px-10">
             <h2 id="contact" className="font-phonk text-3xl md:text-4xl mb-2 scroll-mt-60">{("Contact").toUpperCase()}</h2>
-            <div className="text-center md:text-right text-base md:text-2xl leading-relaxed">
+            <div className="text-center md:text-right text-base md:text-2xl leading-relaxed flex flex-col gap-2">
               <p className="hover:text-[#89ADD1] transition-hover duration-500"><a href="https://www.instagram.com/hanzvisuals_/" target="_blank" rel="noopener"><span className="font-bold">Instagram:</span> @hanzvisuals_</a></p>
               <p className="hover:text-[#89ADD1] transition-hover duration-500"><a href="mailto:hanzvisuals1@gmail.com"><span className="font-bold">Email:</span> hanzvisuals1@gmail.com</a></p>
               <p className="hover:text-[#89ADD1] transition-hover duration-500"><a href="https://www.tiktok.com/@hanzvisualss" target="_blank" rel="noopener"><span className="font-bold">TikTok:</span> @hanzvisualss</a></p>

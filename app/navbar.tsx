@@ -26,7 +26,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <nav className="bg-neutral-950 font-anonymouspro sticky top-0 text-xl md:text-2xl z-50">
+    <nav className="bg-neutral-950 font-plusjakartasans sticky top-0 text-xl md:text-2xl z-50">
       <div className="container mx-auto px-6 md:px-10 md:py-10 py-5 flex justify-between h-[10vh] items-center text-white">
         <div className="flex space-x-20 w-[20vw] md:w-fit">
           <TransitionLink href="/#home" className="hover:text-[#89ADD1] transition-hover duration-500">Home</TransitionLink>

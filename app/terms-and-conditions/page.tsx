@@ -8,7 +8,7 @@ export default function TermsAndConditions() {
         <div className="relative z-10 flex flex-col gap-5 py-16 md:py-28 px-10 md:px-52 text-white">
           <div className="flex flex-col items-center">
             <h1 className="font-humane text-7xl md:text-9xl font-semibold tracking-wider text-center">{("Standard Terms & Licensing").toUpperCase()}</h1>
-            <p className="font-anonymouspro mb-6 text-sm md:text-lg italic font-bold tracking-wide">Version: September 2026</p>
+            <p className="font-plusjakartasans mb-6 text-sm md:text-lg italic font-bold tracking-wide">Version: September 2026</p>
           </div>
           <div className="flex flex-col">
             <p className="mb-3 text-sm md:text-base md:leading-relaxed">These Standard Terms & Licensing apply to photography, videography and other creative media services provided by HanzVisuals ("HanzVisuals", "we", "us" or "our") unless different terms are agreed in writing with the client.</p>

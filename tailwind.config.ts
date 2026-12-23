@@ -12,6 +12,7 @@ const config: Config = {
         phonk: ['Phonk', 'sans-serif'],
         humane: ['Humane', 'sans-serif'],
         anonymouspro: ['AnonymousPro', 'sans-serif'],
+        plusjakartasans: ["var(--font-plusjakartasans)", "Arial", "sans-serif"],
       },
       colors: {
         background: "var(--background)",
